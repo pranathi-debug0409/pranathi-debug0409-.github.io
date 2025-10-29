@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Broken Wi-Fi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #fff8dc, #f9e79f, #fff8dc);
+      background-size: 400% 400%;
+      animation: shine 8s ease-in-out infinite;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    @keyframes shine {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h2 {
+      color: #7a6a2f;
+      font-size: 20px;
+      font-style: italic;
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(-20px);
+      animation: fadeSlideIn 2s ease forwards;
+    }
+
+    @keyframes fadeSlideIn {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .wifi-logo {
+      width: 180px;
+      filter: drop-shadow(0 0 10px rgba(200,160,40,0.4));
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    h1 {
+      color: #a87c00;
+      font-size: 42px;
+      margin-top: 20px;
+      letter-spacing: 2px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    p {
+      font-size: 18px;
+      color: #5a4a00;
+      margin-top: 10px;
+      max-width: 500px;
+    }
+
+    .tools-section {
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .tool {
+      background: #fffdf5;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(200,160,40,0.2);
+      width: 150px;
+      padding: 20px;
+      transition: transform .3s, box-shadow .3s;
+      cursor: pointer;
+    }
+
+    .tool:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(200,160,40,0.4);
+    }
+
+    .tool h3 {
+      color: #a87c00;
+      font-size: 18px;
+      margin: 10px 0 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #7a6a2f;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>"Even broken connections can lead to powerful ideas."</h2>
+
+  <img src="wifi.png" alt="Broken Wi-Fi Logo" class="wifi-logo">
+
+  <h1>Broken Wi-Fi</h1>
+  <p>Your connection seems lost... but creativity never breaks!</p>
+
+  <section class="tools-section">
+    <div class="tool"><h3>Wi-Fi Scanner</h3></div>
+    <div class="tool"><h3>Fix Connection</h3></div>
+    <div class="tool"><h3>Password Finder</h3></div>
+    <div class="tool"><h3>About</h3></div>
+  </section>
+
+
+</body>
+</html>
